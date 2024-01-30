@@ -29,3 +29,13 @@ TG: #@todo_239_bot
 Github: https://github.com/viktor-kon/todobot
 
 ***
+
+@mileZ239 Rock-paper-scissors bot
+
+Бот для игры в камень-ножницы-бумагу
+
+TG: #@testing239_bot
+
+Github: https://github.com/mileZ239/Rock-paper-scissors
+
+***
