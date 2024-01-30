@@ -19,3 +19,13 @@ TG: #@IFMO_TTT_Bot
 Github: https://github.com/thejerome/tgbot-tictactoe
 
 ***
+
+@viktor-kon ToDoBot
+
+Бот для создания списка дел (их добавление и удаление)
+
+TG: #@todo_239_bot
+
+Github: https://github.com/viktor-kon/todobot
+
+***
