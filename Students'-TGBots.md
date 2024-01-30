@@ -8,6 +8,8 @@
 
 _Пример_
 
+***
+
 @thejerome TicTacToeBot
 
 Бот для игры в крестики нолики в режиме хотсит.
@@ -15,3 +17,5 @@ _Пример_
 TG: #@IFMO_TTT_Bot
 
 Github: https://github.com/thejerome/tgbot-tictactoe
+
+***
