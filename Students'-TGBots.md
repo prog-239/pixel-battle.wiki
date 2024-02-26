@@ -39,3 +39,14 @@ TG: #@testing239_bot
 Github: https://github.com/mileZ239/Rock-paper-scissors
 
 ***
+
+@TheSaddestAgent TelegramBinaryGuesser
+
+Бот для игры меньше/больше число методом Бинарного Поиска.
+
+TG: #@binary_guesser_bot
+
+Github: https://github.com/TheSaddestAgent/TelegramBinaryGuesser
+
+***
+
