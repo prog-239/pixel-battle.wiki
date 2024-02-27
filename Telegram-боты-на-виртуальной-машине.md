@@ -39,8 +39,7 @@ https://github.com/prog-239/team.github.io .
 Документация YC, где можно это еще раз посмотреть, в материалах ниже.
 
 Для подключения вам понадобится приватная часть SSH ключа для пользователя students:
-- название ключа: prog-239-ssh-students
-- Содержание ключа можно найти в секретах: https://github.com/organizations/prog-239/settings/secrets/codespaces Имя:PROG_239_SSH_STUDENTS
+- [prog-239-ssh-students](https://github.com/prog-239/keys)
 
 Этот ключ нужно сохранить как файл без расширения и затем использовать для подключения по ssh и sftp:
 
